@@ -1,5 +1,5 @@
 # Pcomp-final-2026fall
-## November 23 Project Log
+## Dec 1 Project Log
 [playtest](https://editor.p5js.org/jessy_chen/sketches/isaNLItJ_)
 
 **PC**
