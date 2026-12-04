@@ -1,7 +1,21 @@
 # Pcomp-final-2026fall
-## Dec 1 Project Log
+## Dec 4 Project Log
 [playtest](https://editor.p5js.org/jessy_chen/sketches/isaNLItJ_)
 
+I have done playtest. Glad that people think the story is fun, and get surprised by some jumpscares.
+
+**PC**
+Add feedback when touching a wrong prop.
+Adjust the text to notice people PRESS the button under the palm.
+Add bgm in the final scene.
+
+**Model**
+Assembled the fabrication prototype! Fabrication is much harder than I imagine...
+
+**Next step**
+Refine the model and print ID cards.
+
+## Dec 1 Project Log
 **PC**
 
 I added character artwork, a CG illustration, and a typewriter effect with sound for the dialogue.
