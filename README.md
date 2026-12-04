@@ -5,14 +5,17 @@
 I have done playtest. Glad that people think the story is fun, and get surprised by some jumpscares.
 
 **PC**
+
 Add feedback when touching a wrong prop.
 Adjust the text to notice people PRESS the button under the palm.
 Add bgm in the final scene.
 
 **Model**
+
 Assembled the fabrication prototype! Fabrication is much harder than I imagine...
 
 **Next step**
+
 Refine the model and print ID cards.
 
 ## Dec 1 Project Log
