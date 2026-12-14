@@ -21,8 +21,10 @@ Content warning: Fictional gore, disturbing imagery, and sudden loud sounds.
 [Demo Video](https://drive.google.com/file/d/1Cub8--qHXD7H3yjX7WFPEExSYKtViDAK/view)
 
 ## Creator
-Written, illustrated, programmed, and fabricated by Jessy Chen
+Written, illustrated, programmed, and fabricated by Qinjie(Jessy) Chen.
+
 Special thanks to Lisa for helping with spray painting.
+
 Background music by Sam and Sumru.
 
 ## AI Use Disclosure
