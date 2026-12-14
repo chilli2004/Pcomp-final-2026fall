@@ -1,6 +1,6 @@
-##The Case of the Patchwork Corpse
+# The Case of the Patchwork Corpse
 
-##Description
+## Description
 Two left hands. One body. How many victims?
 
 You are Officer Rayment, a rookie police officer who has just arrived at the scene of a bizarre murder. In front of you lies a corpse assembled from the body parts of several people. Through a video call, a consulting detective named Sheppard will guide you through the investigation.
@@ -17,13 +17,13 @@ How far would you go simply because someone told you to?
 
 Content warning: Fictional gore, disturbing imagery, and sudden loud sounds.
 
-##Demo Video
+## Demo Video
 [Demo Video](https://drive.google.com/file/d/1Cub8--qHXD7H3yjX7WFPEExSYKtViDAK/view)
 
-##Creator
+## Creator
 Written, illustrated, programmed, and fabricated by Jessy Chen
 Special thanks to Lisa for helping with spray painting.
 Background music by Sam and Sumru.
 
-##AI Use Disclosure
+## AI Use Disclosure
 I used generative AI to brainstorm the initial game flow, draft background artwork, assist with text translation, and generate portions of the p5.js and Arduino code.
