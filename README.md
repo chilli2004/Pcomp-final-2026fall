@@ -1,4 +1,7 @@
 # Pcomp-final-2026fall
+## Dec 13 Project Log
+Everything has been done! Prepare for wintershow.
+
 ## Dec 4 Project Log
 [playtest](https://editor.p5js.org/jessy_chen/sketches/isaNLItJ_)
 
